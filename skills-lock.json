@@ -1,6 +1,36 @@
 {
   "version": 1,
   "skills": {
+    "bmad-agent-architect": {
+      "source": "bmad-code-org/bmad-method",
+      "sourceType": "github",
+      "skillPath": "src/bmm-skills/3-solutioning/bmad-agent-architect/SKILL.md",
+      "computedHash": "ba97fb9c94088a85056656293cb3eea709a0d654065c793533c6a8d5ead9f7f2"
+    },
+    "bmad-agent-pm": {
+      "source": "bmad-code-org/bmad-method",
+      "sourceType": "github",
+      "skillPath": "src/bmm-skills/2-plan-workflows/bmad-agent-pm/SKILL.md",
+      "computedHash": "9e992d61a335d3105af702958cc79bdde582d8b2816025d785ab7e94e8a7f7a1"
+    },
+    "bmad-create-architecture": {
+      "source": "bmad-code-org/bmad-method",
+      "sourceType": "github",
+      "skillPath": "src/bmm-skills/3-solutioning/bmad-create-architecture/SKILL.md",
+      "computedHash": "72302ca5fc614e6f2c59d5ba70c91b8a6bbf8a7827ba09ebc8839d8a05b06db5"
+    },
+    "bmad-create-prd": {
+      "source": "bmad-code-org/bmad-method",
+      "sourceType": "github",
+      "skillPath": "src/bmm-skills/2-plan-workflows/bmad-create-prd/SKILL.md",
+      "computedHash": "427b45e3e4938329cf6c9791d4344b8432172912fd1ed3c9b618a096b9fa42ff"
+    },
+    "bmad-review-adversarial-general": {
+      "source": "bmad-code-org/bmad-method",
+      "sourceType": "github",
+      "skillPath": "src/core-skills/bmad-review-adversarial-general/SKILL.md",
+      "computedHash": "3c341d6f5ab5fddc124eef46ba5381573e1e13dad9695afe880997d23f8768f2"
+    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",

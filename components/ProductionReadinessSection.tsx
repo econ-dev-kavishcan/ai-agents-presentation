@@ -1,6 +1,4 @@
-"use client";
 
-import React from 'react';
 import { FadeIn } from './FadeIn';
 import { CircleDollarSign, Zap } from 'lucide-react';
 

@@ -1,6 +1,3 @@
-"use client";
-
-import React from 'react';
 import { HeroSection } from '../components/HeroSection';
 import { ReactPatternSection } from '../components/ReactPatternSection';
 import { WhatIsFrameworkSection } from '../components/WhatIsFrameworkSection';
@@ -21,6 +18,7 @@ import { AbstractionLayersSection } from '../components/AbstractionLayersSection
 import { ProductionReadinessSection } from '../components/ProductionReadinessSection';
 import { SingleAgentArchitectureSection } from '../components/SingleAgentArchitectureSection';
 import { RouterArchitectureSection } from '../components/RouterArchitectureSection';
+import { LiveDemosSection } from '../components/LiveDemosSection';
 import { ThankYouSection } from '../components/ThankYouSection';
 
 export default function Home() {
@@ -49,6 +47,7 @@ export default function Home() {
         <ProductionReadinessSection />
         <SingleAgentArchitectureSection />
         <RouterArchitectureSection />
+        <LiveDemosSection />
         <ThankYouSection />
       </main>
     </>

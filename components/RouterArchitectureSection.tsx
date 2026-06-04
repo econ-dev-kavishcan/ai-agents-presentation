@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { FadeIn } from './FadeIn';
 import { X, Check } from 'lucide-react';
 
@@ -19,9 +20,11 @@ export const RouterArchitectureSection = () => {
                 className="w-full border border-[#eee] bg-white p-4 lg:p-12 cursor-pointer hover:shadow-xl transition-shadow duration-300 flex flex-col items-center justify-center relative group"
                 onClick={() => setIsImageOpen(true)}
               >
-                <img
+                <Image
                   src="/9.png"
                   alt="Router Architecture Pattern"
+                  width={1200}
+                  height={800}
                   className="w-full h-auto opacity-90 group-hover:opacity-100 transition-opacity mix-blend-multiply"
                 />
                 <div className="absolute bg-[#111] text-white text-sm tracking-widest uppercase px-4 py-2 font-mono bottom-8 right-8 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity">
@@ -86,9 +89,11 @@ export const RouterArchitectureSection = () => {
             <X size={32} />
           </button>
 
-          <img
+          <Image
             src="/9.png"
             alt="Router Architecture Pattern"
+            width={1200}
+            height={800}
             className="max-w-full w-auto object-contain shadow-2xl cursor-default"
             style={{ height: '80vh' }}
             onClick={(e) => e.stopPropagation()}

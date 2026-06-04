@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { FadeIn } from './FadeIn';
 import { X, Quote } from 'lucide-react';
 
@@ -56,7 +57,7 @@ export const AgentLoopSection = () => {
           <div className="mt-32 bg-[#111] p-10 lg:p-24 text-center text-white relative overflow-hidden">
             <Quote className="absolute top-12 left-12 text-[#333] opacity-50" size={80} strokeWidth={1} />
             <p className="text-3xl lg:text-4xl leading-relaxed font-serif italic max-w-4xl mx-auto relative z-10 text-[#eee]">
-              "This pattern is isomorphic to control theory feedback systems where the reasoning layer represents the controller, the current state represents the system state, errors represent unmet goals, tool invocations represent control actions, and tool results represent feedback signals."
+              &quot;This pattern is isomorphic to control theory feedback systems where the reasoning layer represents the controller, the current state represents the system state, errors represent unmet goals, tool invocations represent control actions, and tool results represent feedback signals.&quot;
             </p>
           </div>
         </FadeIn>
@@ -66,9 +67,11 @@ export const AgentLoopSection = () => {
             className="w-full mt-24 border border-[#eee] bg-white p-4 lg:p-12 cursor-pointer hover:shadow-xl transition-shadow duration-300 flex flex-col items-center justify-center relative group"
             onClick={() => setIsImageOpen(true)}
           >
-            <img 
-              src="/5.png" 
-              alt="The Agent Loop" 
+            <Image
+              src="/5.png"
+              alt="The Agent Loop"
+              width={1200}
+              height={800}
               className="w-full max-w-5xl h-auto opacity-90 group-hover:opacity-100 transition-opacity"
             />
             <div className="absolute bg-[#111] text-white text-sm tracking-widest uppercase px-4 py-2 font-mono bottom-8 right-8 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity">
@@ -94,9 +97,11 @@ export const AgentLoopSection = () => {
             <X size={32} />
           </button>
           
-          <img 
-            src="/5.png" 
-            alt="The Agent Loop" 
+          <Image
+            src="/5.png"
+            alt="The Agent Loop"
+            width={1200}
+            height={800}
             className="max-w-full w-auto object-contain shadow-2xl cursor-default"
             style={{ height: '80vh' }}
             onClick={(e) => e.stopPropagation()}

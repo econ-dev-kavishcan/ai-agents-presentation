@@ -1,6 +1,3 @@
-"use client";
-
-import React from 'react';
 import { FadeIn } from './FadeIn';
 import { Cpu, Plug, Box, Leaf } from 'lucide-react';
 

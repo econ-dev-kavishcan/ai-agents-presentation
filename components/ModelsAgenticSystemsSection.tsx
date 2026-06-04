@@ -1,6 +1,4 @@
-"use client";
 
-import React from 'react';
 import { FadeIn } from './FadeIn';
 import { Sparkles, Server, Layers } from 'lucide-react';
 

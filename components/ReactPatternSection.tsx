@@ -1,6 +1,4 @@
-import React from 'react';
 import Image from 'next/image';
-import { ArrowDown, ArrowRight, CornerDownLeft, CornerUpLeft } from 'lucide-react';
 import { FadeIn } from './FadeIn';
 
 export const ReactPatternSection = () => {
@@ -35,7 +33,7 @@ export const ReactPatternSection = () => {
                   <span className="font-mono text-base text-[#888]">01</span> Thought
                 </h3>
                 <p className="text-xl text-[#666] leading-relaxed">
-                  The agent reasons about the current state - what it knows, what it doesn't know, and what action to take next. The agent "expresses its internal reasoning" as an explicit text trace.
+                  The agent reasons about the current state - what it knows, what it doesn&apos;t know, and what action to take next. The agent &quot;expresses its internal reasoning&quot; as an explicit text trace.
                 </p>
               </div>
             </FadeIn>
@@ -57,7 +55,7 @@ export const ReactPatternSection = () => {
                   <span className="font-mono text-base text-[#888]">03</span> Observation
                 </h3>
                 <p className="text-xl text-[#666] leading-relaxed">
-                  The system feeds the result of the action back to the LLM. "If the action was a web search, the observation is the search snippet. If it was a failed API call, the observation is the error message".
+                  The system feeds the result of the action back to the LLM. &quot;If the action was a web search, the observation is the search snippet. If it was a failed API call, the observation is the error message&quot;.
                 </p>
               </div>
             </FadeIn>

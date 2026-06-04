@@ -1,6 +1,4 @@
-"use client";
 
-import React from 'react';
 import { FadeIn } from './FadeIn';
 import { Target, Shield, PenTool } from 'lucide-react';
 
